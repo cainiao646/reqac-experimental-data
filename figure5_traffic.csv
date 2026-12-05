@@ -1,0 +1,5 @@
+"method","activations","requests","eligible","qualified_by_deadline","mean_pre_update_kB","mean_update_kB","pre_update_accounting"
+"ReQAC","36","288","88","88","66.99733333333333","5.702555555555556","measured"
+"Full table","36","288","88","88","269.077","52.27247222222222","measured"
+"Selective table","36","288","88","57","51.815666666666665","21.31447222222222","measured"
+"Groth16","36","288","88","0","26.981","4.583361111111111","reconstructed"
